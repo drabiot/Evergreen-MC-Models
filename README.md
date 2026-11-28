@@ -146,7 +146,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/betterave.png" alt="Betterave" width="200">
+  <img src="images/betterave_idle.gif" alt="Betterave" width="300">
+  <img src="images/betterave_hurt.gif" alt="Betterave" width="300">
+  <img src="images/betterave_destroy.gif" alt="Betterave" width="300">
 </div>
 
 ### Carrot / Carotte
