@@ -36,7 +36,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/cactus_rouge.png" alt="Cactus Rouge" width="200">
+  <img src="images/cactus_rouge_idle.gif" alt="Cactus Rouge" width="300">
+  <img src="images/cactus_rouge_hurt.gif" alt="Cactus Rouge" width="300">
+  <img src="images/cactus_rouge_destroy.gif" alt="Cactus Rouge" width="300">
 </div>
 
 ### Nettle / Orties
@@ -47,7 +49,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/ortie.png" alt="Ortie" width="200">
+  <img src="images/ortie_idle.gif" alt="Ortie" width="300">
+  <img src="images/ortie_hurt.gif" alt="Ortie" width="300">
+  <img src="images/ortie_destroy.gif" alt="Ortie" width="300">
 </div>
 
 ### Lettuce / Laitue
@@ -57,7 +61,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/laitue.png" alt="Laitue" width="200">
+  <img src="images/laitue_idle.gif" alt="Laitue" width="300">
+  <img src="images/laitue_hurt.gif" alt="Laitue" width="300">
+  <img src="images/laitue_destroy.gif" alt="Laitue" width="300">
 </div>
 
 ### Sage / Sauge
@@ -67,7 +73,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/sauge.png" alt="Sauge" width="200">
+  <img src="images/sauge_idle.gif" alt="Sauge" width="300">
+  <img src="images/sauge_hurt.gif" alt="Sauge" width="300">
+  <img src="images/sauge_destroy.gif" alt="Sauge" width="300">
 </div>
 
 
@@ -80,7 +88,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/fleur_lupine_rose.png" alt="Fleur Lupine Rose" width="200">
+  <img src="images/fleur_lupine_rose_idle.gif" alt="Fleur Lupine Rose" width="300">
+  <img src="images/fleur_lupine_rose_hurt.gif" alt="Fleur Lupine Rose" width="300">
+  <img src="images/fleur_lupine_rose_destroy.gif" alt="Fleur Lupine Rose" width="300">
 </div>
 
 
@@ -93,7 +103,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/cerisier.png" alt="Cerisier" width="200">
+  <img src="images/cerisier_idle.gif" alt="Cerisier" width="300">
+  <img src="images/cerisier_hurt.gif" alt="Cerisier" width="300">
+  <img src="images/cerisier_destroy.gif" alt="Cerisier" width="300">
 </div>
 
 ### Strawberry / Fraise
@@ -103,7 +115,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/fraisier.png" alt="Fraisier" width="200">
+  <img src="images/fraisier_idle.gif" alt="Fraisier" width="300">
+  <img src="images/fraisier_hurt.gif" alt="Fraisier" width="300">
+  <img src="images/fraisier_destroy.gif" alt="Fraisier" width="300">
 </div>
 
 ### Raspberry / Framboise
@@ -113,7 +127,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/framboisier.png" alt="Framboisier" width="200">
+  <img src="images/framboisier_idle.gif" alt="Framboisier" width="300">
+  <img src="images/framboisier_hurt.gif" alt="Framboisier" width="300">
+  <img src="images/framboisier_destroy.gif" alt="Framboisier" width="300">
 </div>
 
 ### Wild tomato / Tomate sauvage
@@ -123,7 +139,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/tomate_sauvage.png" alt="Tomate Sauvage" width="100">
+  <img src="images/tomate_sauvage_idle.gif" alt="Tomate Sauvage" width="200">
+  <img src="images/tomate_sauvage_hurt.gif" alt="Tomate Sauvage" width="200">
+  <img src="images/tomate_sauvage_destroy.gif" alt="Tomate Sauvage" width="200">
 </div>
 
 ### Red grape / Raisin rouge
@@ -133,7 +151,9 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/vigne_rouge.png" alt="Vigne Rouge" width="200">
+  <img src="images/vigne_rouge_idle.gif" alt="Vigne Rouge" width="300">
+  <img src="images/vigne_rouge_hurt.gif" alt="Vigne Rouge" width="300">
+  <img src="images/vigne_rouge_destroy.gif" alt="Vigne Rouge" width="300">
 </div>
 
 
@@ -158,5 +178,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ```
 
 <div align="center">
-  <img src="images/carotte.png" alt="Carotte" width="200">
+  <img src="images/carotte_idle.gif" alt="Carotte" width="300">
+  <img src="images/carotte_hurt.gif" alt="Carotte" width="300">
+  <img src="images/carotte_destroy.gif" alt="Carotte" width="300">
 </div>
