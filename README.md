@@ -27,6 +27,8 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   - [Carrot / Carotte](#carrot--carotte)
 - [Rocks](#rocks)
   - [Sand / Sable](#sand--sable)
+  - [Red Sand / Sable Roux](#red-sand--sable-roux)
+  - [White Sand / Sable Blanc](#white-sand--sable-blanc)
 
 ## Plants
 
@@ -189,11 +191,35 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 ### Sand / Sable
 
 ```bash
-  ./sand/sand.bbmodel
+  ./sable/sable.bbmodel
 ```
 
 <div align="center">
   <img src="images/sable_idle.gif" alt="Sand" width="300">
   <img src="images/sable_hurt.gif" alt="Sand" width="300">
   <img src="images/sable_destroy.gif" alt="Sand" width="300">
+</div>
+
+### Red Sand / Sable Roux
+
+```bash
+  ./sable/sable_roux.bbmodel
+```
+
+<div align="center">
+  <img src="images/sable_roux_idle.gif" alt="Red Sand" width="300">
+  <img src="images/sable_roux_hurt.gif" alt="Red Sand" width="300">
+  <img src="images/sable_roux_destroy.gif" alt="Red Sand" width="300">
+</div>
+
+### White Sand / Sable Blanc
+
+```bash
+  ./sable/sable_blanc.bbmodel
+```
+
+<div align="center">
+  <img src="images/sable_blanc_idle.gif" alt="White Sand" width="300">
+  <img src="images/sable_blanc_hurt.gif" alt="White Sand" width="300">
+  <img src="images/sable_blanc_destroy.gif" alt="White Sand" width="300">
 </div>
