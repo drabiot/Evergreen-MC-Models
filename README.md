@@ -25,7 +25,8 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 - [Vegetables](#vegetables)
   - [Beetroot / Betterave](#beetroot--betterave)
   - [Carrot / Carotte](#carrot--carotte)
-
+- [Rocks](#rocks)
+  - [Sand / Sable](#sand--sable)
 
 ## Plants
 
@@ -181,4 +182,18 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/carotte_idle.gif" alt="Carotte" width="300">
   <img src="images/carotte_hurt.gif" alt="Carotte" width="300">
   <img src="images/carotte_destroy.gif" alt="Carotte" width="300">
+</div>
+
+## Rocks
+
+### Sand / Sable
+
+```bash
+  ./sand/sand.bbmodel
+```
+
+<div align="center">
+  <img src="images/sable_idle.gif" alt="Sand" width="300">
+  <img src="images/sable_hurt.gif" alt="Sand" width="300">
+  <img src="images/sable_destroy.gif" alt="Sand" width="300">
 </div>
