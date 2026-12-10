@@ -16,6 +16,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   - [Sage / Sauge](#sage--sauge)
 - [Flowers](#flowers)
   - [Pink Lupine flower / Fleur Lupine rose](#pink-lupine-flower--fleur-lupine-rose)
+  - [Flax / Lin](#flax--lin)
 - [Fruits](#fruits)
   - [Cherry / Cerise](#cherry--cerise)
   - [Strawberry / Fraise](#strawberry--fraise)
@@ -96,6 +97,17 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/fleur_lupine_rose_destroy.gif" alt="Fleur Lupine Rose" width="300">
 </div>
 
+### Flax / Lin
+
+```bash
+  ./lin/lin.bbmodel
+```
+
+<div align="center">
+  <img src="images/lin_idle.gif" alt="Fleur Lupine Rose" width="300">
+  <img src="images/lin_hurt.gif" alt="Fleur Lupine Rose" width="300">
+  <img src="images/lin_destroy.gif" alt="Fleur Lupine Rose" width="300">
+</div>
 
 ## Fruits
 
