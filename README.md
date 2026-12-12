@@ -9,27 +9,31 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 
 # Summary
 
-- [Plants](#plants)
-  - [Red cactus / Cactus rouge](#red-cactus--cactus-rouge)
-  - [Nettle / Orties](#nettle--orties)
-  - [Lettuce / Laitue](#lettuce--laitue)
-  - [Sage / Sauge](#sage--sauge)
-- [Flowers](#flowers)
-  - [Pink Lupine flower / Fleur Lupine rose](#pink-lupine-flower--fleur-lupine-rose)
-  - [Flax / Lin](#flax--lin)
-- [Fruits](#fruits)
-  - [Cherry / Cerise](#cherry--cerise)
-  - [Strawberry / Fraise](#strawberry--fraise)
-  - [Raspberry / Framboise](#raspberry--framboise)
-  - [Wild tomato / Tomates sauvage](#wild-tomato--tomate-sauvage)
-  - [Red grape / Raisin rouge](#red-grape--raisin-rouge)
-- [Vegetables](#vegetables)
-  - [Beetroot / Betterave](#beetroot--betterave)
-  - [Carrot / Carotte](#carrot--carotte)
-- [Rocks](#rocks)
-  - [Sand / Sable](#sand--sable)
-  - [Red Sand / Sable Roux](#red-sand--sable-roux)
-  - [White Sand / Sable Blanc](#white-sand--sable-blanc)
+- [Models](#models)
+  - [Plants](#plants)
+    - [Red cactus / Cactus rouge](#red-cactus--cactus-rouge)
+    - [Nettle / Orties](#nettle--orties)
+    - [Lettuce / Laitue](#lettuce--laitue)
+    - [Sage / Sauge](#sage--sauge)
+  - [Flowers](#flowers)
+    - [Pink Lupine flower / Fleur Lupine rose](#pink-lupine-flower--fleur-lupine-rose)
+    - [Flax / Lin](#flax--lin)
+  - [Fruits](#fruits)
+    - [Cherry / Cerise](#cherry--cerise)
+    - [Strawberry / Fraise](#strawberry--fraise)
+    - [Raspberry / Framboise](#raspberry--framboise)
+    - [Wild tomato / Tomates sauvage](#wild-tomato--tomate-sauvage)
+    - [Red grape / Raisin rouge](#red-grape--raisin-rouge)
+  - [Vegetables](#vegetables)
+    - [Beetroot / Betterave](#beetroot--betterave)
+    - [Carrot / Carotte](#carrot--carotte)
+  - [Rocks](#rocks)
+    - [Sand / Sable](#sand--sable)
+    - [Red Sand / Sable Roux](#red-sand--sable-roux)
+    - [White Sand / Sable Blanc](#white-sand--sable-blanc)
+- [To do List](#to-do-list)
+
+# Models
 
 ## Plants
 
@@ -235,3 +239,14 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/sable_blanc_hurt.gif" alt="White Sand" width="300">
   <img src="images/sable_blanc_destroy.gif" alt="White Sand" width="300">
 </div>
+
+# To do List
+
+- Sandstone / Pierre de Grès (3 size)
+- Volcanic Stone / Roche Volcanique (3 size)
+- Green Mint / Menthe verte
+- Dehydrated Mint / Menthe sèche
+- Orange Tree / Oranger
+- Lemon Tree / Citronnier
+- Pepper Plant / Plante de Poivre
+- Salt Rock / Minerais de Sel
