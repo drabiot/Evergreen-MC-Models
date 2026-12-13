@@ -16,6 +16,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Lettuce / Laitue](#lettuce--laitue)
     - [Sage / Sauge](#sage--sauge)
     - [Green Mint / Menthe Verte](#green-mint--menthe-verte)
+    - [Dehydrated Mint / Menthe Sèche](#dehydrated-mint--menthe-seche)
   - [Flowers](#flowers)
     - [Pink Lupine flower / Fleur Lupine rose](#pink-lupine-flower--fleur-lupine-rose)
     - [Flax / Lin](#flax--lin)
@@ -99,6 +100,18 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/menthe_verte_idle.gif" alt="Menthe Verte" width="300">
   <img src="images/menthe_verte_hurt.gif" alt="Menthe Verte" width="300">
   <img src="images/menthe_verte_destroy.gif" alt="Menthe Verte" width="300">
+</div>
+
+### Dehydrated Mint / Menthe Sèche
+
+```bash
+  ./menthe/menthe_seche.bbmodel
+```
+
+<div align="center">
+  <img src="images/menthe_seche_idle.gif" alt="Menthe Sèche" width="300">
+  <img src="images/menthe_seche_hurt.gif" alt="Menthe Sèche" width="300">
+  <img src="images/menthe_seche_destroy.gif" alt="Menthe Sèche" width="300">
 </div>
 
 
@@ -283,6 +296,5 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 
 - Sandstone / Pierre de Grès (3 size)
 - Volcanic Stone / Roche Volcanique (3 size)
-- Dehydrated Mint / Menthe sèche
 - Pepper Plant / Plante de Poivre
 - Salt Rock / Minerais de Sel
