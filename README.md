@@ -20,6 +20,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Flax / Lin](#flax--lin)
   - [Fruits](#fruits)
     - [Cherry / Cerise](#cherry--cerise)
+    - [Orange Tree / Oranger](#orange-tree--oranger)
     - [Strawberry / Fraise](#strawberry--fraise)
     - [Raspberry / Framboise](#raspberry--framboise)
     - [Wild tomato / Tomates sauvage](#wild-tomato--tomate-sauvage)
@@ -125,6 +126,18 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/cerisier_idle.gif" alt="Cerisier" width="300">
   <img src="images/cerisier_hurt.gif" alt="Cerisier" width="300">
   <img src="images/cerisier_destroy.gif" alt="Cerisier" width="300">
+</div>
+
+### Orange Tree / Oranger
+
+```bash
+  ./oranger/oranger.bbmodel
+```
+
+<div align="center">
+  <img src="images/oranger_idle.gif" alt="Oranger" width="300">
+  <img src="images/oranger_hurt.gif" alt="Oranger" width="300">
+  <img src="images/oranger_destroy.gif" alt="Oranger" width="300">
 </div>
 
 ### Strawberry / Fraise
@@ -246,7 +259,6 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 - Volcanic Stone / Roche Volcanique (3 size)
 - Green Mint / Menthe verte
 - Dehydrated Mint / Menthe sèche
-- Orange Tree / Oranger
 - Lemon Tree / Citronnier
 - Pepper Plant / Plante de Poivre
 - Salt Rock / Minerais de Sel
