@@ -15,11 +15,13 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Nettle / Orties](#nettle--orties)
     - [Lettuce / Laitue](#lettuce--laitue)
     - [Sage / Sauge](#sage--sauge)
+    - [Green Mint / Menthe Verte](#green-mint--menthe-verte)
   - [Flowers](#flowers)
     - [Pink Lupine flower / Fleur Lupine rose](#pink-lupine-flower--fleur-lupine-rose)
     - [Flax / Lin](#flax--lin)
   - [Fruits](#fruits)
     - [Cherry / Cerise](#cherry--cerise)
+    - [Lemon Tree / Citronnier](#lemon-tree--citronnier)
     - [Orange Tree / Oranger](#orange-tree--oranger)
     - [Strawberry / Fraise](#strawberry--fraise)
     - [Raspberry / Framboise](#raspberry--framboise)
@@ -87,6 +89,18 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/sauge_destroy.gif" alt="Sauge" width="300">
 </div>
 
+### Green Mint / Menthe Verte
+
+```bash
+  ./menthe/menthe_verte.bbmodel
+```
+
+<div align="center">
+  <img src="images/menthe_verte_idle.gif" alt="Menthe Verte" width="300">
+  <img src="images/menthe_verte_hurt.gif" alt="Menthe Verte" width="300">
+  <img src="images/menthe_verte_destroy.gif" alt="Menthe Verte" width="300">
+</div>
+
 
 ## Flowers
 
@@ -126,6 +140,18 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/cerisier_idle.gif" alt="Cerisier" width="300">
   <img src="images/cerisier_hurt.gif" alt="Cerisier" width="300">
   <img src="images/cerisier_destroy.gif" alt="Cerisier" width="300">
+</div>
+
+### Lemon Tree / Citronnier
+
+```bash
+  ./citronnier/citronnier.bbmodel
+```
+
+<div align="center">
+  <img src="images/citronnier_idle.gif" alt="Citronnier" width="300">
+  <img src="images/citronnier_hurt.gif" alt="Citronnier" width="300">
+  <img src="images/citronnier_destroy.gif" alt="Citronnier" width="300">
 </div>
 
 ### Orange Tree / Oranger
@@ -257,8 +283,6 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 
 - Sandstone / Pierre de Grès (3 size)
 - Volcanic Stone / Roche Volcanique (3 size)
-- Green Mint / Menthe verte
 - Dehydrated Mint / Menthe sèche
-- Lemon Tree / Citronnier
 - Pepper Plant / Plante de Poivre
 - Salt Rock / Minerais de Sel
