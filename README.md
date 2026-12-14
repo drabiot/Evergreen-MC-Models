@@ -17,6 +17,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Sage / Sauge](#sage--sauge)
     - [Green Mint / Menthe Verte](#green-mint--menthe-verte)
     - [Dehydrated Mint / Menthe Sèche](#dehydrated-mint--menthe-seche)
+    - [Black Pepper / Poivre Noir](#black-pepper--poivre-noir)
   - [Flowers](#flowers)
     - [Pink Lupine flower / Fleur Lupine rose](#pink-lupine-flower--fleur-lupine-rose)
     - [Flax / Lin](#flax--lin)
@@ -112,6 +113,18 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/menthe_seche_idle.gif" alt="Menthe Sèche" width="300">
   <img src="images/menthe_seche_hurt.gif" alt="Menthe Sèche" width="300">
   <img src="images/menthe_seche_destroy.gif" alt="Menthe Sèche" width="300">
+</div>
+
+### Black Pepper / Poivre Noir
+
+```bash
+  ./poivre/poivre.bbmodel
+```
+
+<div align="center">
+  <img src="images/poivre_idle.gif" alt="Poivre Noir" width="300">
+  <img src="images/poivre_hurt.gif" alt="Poivre Noir" width="300">
+  <img src="images/poivre_destroy.gif" alt="Poivre Noir" width="300">
 </div>
 
 
@@ -296,5 +309,4 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 
 - Sandstone / Pierre de Grès (3 size)
 - Volcanic Stone / Roche Volcanique (3 size)
-- Pepper Plant / Plante de Poivre
 - Salt Rock / Minerais de Sel
