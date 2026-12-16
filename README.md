@@ -36,6 +36,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Sand / Sable](#sand--sable)
     - [Red Sand / Sable Roux](#red-sand--sable-roux)
     - [White Sand / Sable Blanc](#white-sand--sable-blanc)
+    - [Volcanic Rock / Roche Volcanique](#volcanic-rock--roche-volcanique)
 - [To do List](#to-do-list)
 
 # Models
@@ -303,6 +304,20 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/sable_blanc_idle.gif" alt="White Sand" width="300">
   <img src="images/sable_blanc_hurt.gif" alt="White Sand" width="300">
   <img src="images/sable_blanc_destroy.gif" alt="White Sand" width="300">
+</div>
+
+### Volcanic Rock / Roche Volcanique
+
+```bash
+  ./roche_volcanique/roche_volcanique_petit.bbmodel
+  ./roche_volcanique/roche_volcanique_moyen.bbmodel
+  ./roche_volcanique/roche_volcanique_grand.bbmodel
+```
+
+<div align="center">
+  <img src="images/roche_volcanique_grand_idle.gif" alt="Roche Volcanique Grand" width="300">
+  <img src="images/roche_volcanique_grand_hurt.gif" alt="Roche Volcanique Grand" width="300">
+  <img src="images/roche_volcanique_grand_destroy.gif" alt="Roche Volcanique Grand" width="300">
 </div>
 
 # To do List
