@@ -320,8 +320,19 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/roche_volcanique_grand_destroy.gif" alt="Roche Volcanique Grand" width="300">
 </div>
 
+<div align="center">
+  <img src="images/roche_volcanique_moyen_idle.gif" alt="Roche Volcanique Moyen" width="300">
+  <img src="images/roche_volcanique_moyen_hurt.gif" alt="Roche Volcanique Moyen" width="300">
+  <img src="images/roche_volcanique_moyen_destroy.gif" alt="Roche Volcanique Moyen" width="300">
+</div>
+
+<div align="center">
+  <img src="images/roche_volcanique_petit_idle.gif" alt="Roche Volcanique Petit" width="300">
+  <img src="images/roche_volcanique_petit_hurt.gif" alt="Roche Volcanique Petit" width="300">
+  <img src="images/roche_volcanique_petit_destroy.gif" alt="Roche Volcanique Petit" width="300">
+</div>
+
 # To do List
 
 - Sandstone / Pierre de Grès (3 size)
-- Volcanic Stone / Roche Volcanique (3 size)
 - Salt Rock / Minerais de Sel
