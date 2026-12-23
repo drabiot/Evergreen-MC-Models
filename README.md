@@ -37,6 +37,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Red Sand / Sable Roux](#red-sand--sable-roux)
     - [White Sand / Sable Blanc](#white-sand--sable-blanc)
     - [Volcanic Rock / Roche Volcanique](#volcanic-rock--roche-volcanique)
+    - [Salt Rock / Bloc de Sel](#salt-rock--bloc-de-sel)
 - [To do List](#to-do-list)
 
 # Models
@@ -332,7 +333,32 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/roche_volcanique_petit_destroy.gif" alt="Roche Volcanique Petit" width="300">
 </div>
 
+### Salt Rock / Bloc de Sel
+
+```bash
+  ./sel/sel_petit.bbmodel
+  ./sel/sel_moyen.bbmodel
+  ./sel/sel_grand.bbmodel
+```
+
+<div align="center">
+  <img src="images/sel_grand_idle.gif" alt="Bloc de Sel Grand" width="300">
+  <img src="images/sel_grand_hurt.gif" alt="Bloc de Sel Grand" width="300">
+  <img src="images/sel_grand_destroy.gif" alt="Bloc de Sel Grand" width="300">
+</div>
+
+<div align="center">
+  <img src="images/sel_moyen_idle.gif" alt="Bloc de Sel Moyen" width="300">
+  <img src="images/sel_moyen_hurt.gif" alt="Bloc de Sel Moyen" width="300">
+  <img src="images/sel_moyen_destroy.gif" alt="Bloc de Sel Moyen" width="300">
+</div>
+
+<div align="center">
+  <img src="images/sel_petit_idle.gif" alt="Bloc de Sel Petit" width="300">
+  <img src="images/sel_petit_hurt.gif" alt="Bloc de Sel Petit" width="300">
+  <img src="images/sel_petit_destroy.gif" alt="Bloc de Sel Petit" width="300">
+</div>
+
 # To do List
 
 - Sandstone / Pierre de Grès (3 size)
-- Salt Rock / Minerais de Sel
