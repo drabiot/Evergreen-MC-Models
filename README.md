@@ -10,6 +10,10 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 # Summary
 
 - [Models](#models)
+  - [Animals](#animals)
+    - [Hen / Poule](#hen--poule)
+    - [Rooster / Coq](#rooster--coq)
+    - [Owl / Chouette](#owl--chouette)
   - [Plants](#plants)
     - [Red cactus / Cactus rouge](#red-cactus--cactus-rouge)
     - [Nettle / Orties](#nettle--orties)
@@ -38,9 +42,42 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [White Sand / Sable Blanc](#white-sand--sable-blanc)
     - [Volcanic Rock / Roche Volcanique](#volcanic-rock--roche-volcanique)
     - [Salt Rock / Bloc de Sel](#salt-rock--bloc-de-sel)
+    - [Sandstone / Pierre de Grès](#sandstone--pierre-de-grès)
 - [To do List](#to-do-list)
 
 # Models
+
+## Animals
+
+### Hen / Poule
+
+```bash
+  ./poules/poule.bbmodel
+```
+
+<div align="center">
+  <img src="images/poule.gif" alt="Poule" width="500">
+</div>
+
+### Rooster / Coq
+
+```bash
+  ./poules/coq.bbmodel
+```
+
+<div align="center">
+  <img src="images/coq.gif" alt="Coq" width="500">
+</div>
+
+### Owl / Chouette
+
+```bash
+  ./chouette/chouette.bbmodel
+```
+
+<div align="center">
+  <img src="images/chouette.gif" alt="Chouette" width="500">
+</div>
 
 ## Plants
 
@@ -359,6 +396,30 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
   <img src="images/sel_petit_destroy.gif" alt="Bloc de Sel Petit" width="300">
 </div>
 
-# To do List
+### Sandstone / Pierre de Grès
 
-- Sandstone / Pierre de Grès (3 size)
+```bash
+  ./gres/gres_petit.bbmodel
+  ./gres/gres_moyen.bbmodel
+  ./gres/gres_grand.bbmodel
+```
+
+<!-- <div align="center">
+  <img src="images/gres_grand_idle.gif" alt="Pierre de Grès Grand" width="300">
+  <img src="images/gres_grand_hurt.gif" alt="Pierre de Grès Grand" width="300">
+  <img src="images/gres_grand_destroy.gif" alt="Pierre de Grès Grand" width="300">
+</div>
+
+<div align="center">
+  <img src="images/gres_moyen_idle.gif" alt="Pierre de Grès Moyen" width="300">
+  <img src="images/gres_moyen_hurt.gif" alt="Pierre de Grès Moyen" width="300">
+  <img src="images/gres_moyen_destroy.gif" alt="Pierre de Grès Moyen" width="300">
+</div>
+
+<div align="center">
+  <img src="images/gres_petit_idle.gif" alt="Pierre de Grès Petit" width="300">
+  <img src="images/gres_petit_hurt.gif" alt="Pierre de Grès Petit" width="300">
+  <img src="images/gres_petit_destroy.gif" alt="Pierre de Grès Petit" width="300">
+</div> -->
+
+# To do List
