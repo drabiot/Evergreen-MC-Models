@@ -14,6 +14,7 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
     - [Hen / Poule](#hen--poule)
     - [Rooster / Coq](#rooster--coq)
     - [Owl / Chouette](#owl--chouette)
+    - [Turtle / Tortue](#turtle--tortue)
   - [Plants](#plants)
     - [Red cactus / Cactus rouge](#red-cactus--cactus-rouge)
     - [Nettle / Orties](#nettle--orties)
@@ -77,6 +78,16 @@ Minecraft models for custom plants, flowers, fruits and vegetables.
 
 <div align="center">
   <img src="images/chouette.gif" alt="Chouette" width="500">
+</div>
+
+### Turtle / Tortue
+
+```bash
+  ./tortue/tortue.bbmodel
+```
+
+<div align="center">
+  <img src="images/tortue.gif" alt="Tortue" width="500">
 </div>
 
 ## Plants
